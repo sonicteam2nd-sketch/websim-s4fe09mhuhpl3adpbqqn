@@ -1,0 +1,180 @@
+<html>
+
+<head>
+  <title>Dandys World Episode Generator</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/react@18/umd/react.development.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@babel/standalone/babel.min.js"></script>
+</head>
+
+<body>
+  <div id="themeContainer" class="option-row">
+    <label for="themeSelector">Theme</label>
+    <select id="themeSelector">
+      <option value="light">Light</option>
+      <option value="dark">Dark</option>
+      <option value="midnight">Midnight</option>
+      <option value="boxten">Boxten</option>
+      <option value="brightney">Brightney</option>
+      <option value="connie">Connie</option>
+      <option value="cosmo">Cosmo</option>
+      <option value="finn">Finn</option>
+      <option value="flutter">Flutter</option>
+      <option value="gigi">Gigi</option>
+    </select>
+  </div>
+  <button id="tutorialButton" class="floating-button">?</button>
+
+  <img id="logo" src="/Untitled390_20250507221804.png" alt="Dandy's World Logo">
+
+  <textarea id="prompt" placeholder="Enter your episode prompt here..."></textarea>
+  <div id="options">
+    <div class="options-section">
+      <h3>Episode Length</h3>
+      <div class="option-row">
+        <label for="fullLengthToggle">Full Episode Length</label>
+        <label class="switch">
+          <input type="checkbox" id="fullLengthToggle">
+          <span class="slider round"></span>
+        </label>
+      </div>
+      <div class="option-row">
+        <label for="superFullLengthToggle">SUPER Episode Length</label>
+        <label class="switch">
+          <input type="checkbox" id="superFullLengthToggle">
+          <span class="slider round"></span>
+        </label>
+      </div>
+      <div class="option-row">
+        <label for="movieLengthToggle">Movie Length</label>
+        <label class="switch">
+          <input type="checkbox" id="movieLengthToggle">
+          <span class="slider round"></span>
+        </label>
+      </div>
+      <div class="option-row">
+        <label for="marathonScriptToggle">Marathon Script</label>
+        <label class="switch">
+          <input type="checkbox" id="marathonScriptToggle">
+          <span class="slider round"></span>
+        </label>
+      </div>
+      <div id="marathon-script-warning" style="display: none;">Warning: Enabling Marathon Script will result in an extremely long script (30,000-40,000 words), requiring significant plot development, multiple interwoven storylines, and extended character arcs. This will take a very long time to generate and is intended for highly ambitious narratives.</div>
+      <div class="option-row">
+        <label for="ultrascriptToggle">ULTRASCRIPT</label>
+        <label class="switch">
+          <input type="checkbox" id="ultrascriptToggle">
+          <span class="slider round"></span>
+        </label>
+      </div>
+      <div id="ultrascript-warning" class="warning-message" style="display: none;">ULTRA Warning: Enabling ULTRASCRIPT will result in an astronomically long script (50,000-60,000 words), demanding unparalleled plot complexity, numerous deeply interconnected storylines, profound character development, and an epic scale. This will take an exceptionally long time to generate and is intended for the most ambitious and comprehensive narratives.</div>
+    </div>
+
+    <div class="options-section">
+      <h3>Violence Mode</h3>
+      <div class="option-row">
+        <label for="violentModeToggle">Violent Mode</label>
+        <label class="switch">
+          <input type="checkbox" id="violentModeToggle">
+          <span class="slider round"></span>
+        </label>
+      </div>
+      <div id="violent-mode-warning" style="display: none;">Warning: Enabling Violent Mode may result in content with intense conflict, dramatic situations, or dark humor.</div>
+      <div class="option-row">
+        <label for="veryViolentModeToggle">VERY Violent Mode</label>
+        <label class="switch">
+          <input type="checkbox" id="veryViolentModeToggle">
+          <span class="slider round"></span>
+        </label>
+      </div>
+      <div id="very-violent-mode-warning" style="display: none;">EXTREME Warning: Enabling VERY Violent Mode will result in content with intense conflict, graphic descriptions, significant peril, darker themes, and intense dramatic situations. Proceed with caution.</div>
+      <div class="option-row">
+        <label for="ultraviolenceToggle">Ultraviolence</label>
+        <label class="switch">
+          <input type="checkbox" id="ultraviolenceToggle">
+          <span class="slider round"></span>
+        </label>
+      </div>
+      <div id="ultraviolence-warning" style="display: none;">ULTRA Warning: Enabling Ultraviolence will push the script's violence and intensity to its absolute limit, potentially including extremely graphic descriptions, intense gore, psychological horror, and themes far beyond typical dark humor. This mode is intended for mature audiences and may be deeply disturbing. USE WITH EXTREME CAUTION.</div>
+      <div class="option-row">
+        <label for="gorefestToggle">Gorefest</label>
+        <label class="switch">
+          <input type="checkbox" id="gorefestToggle">
+          <span class="slider round"></span>
+        </label>
+      </div>
+      <div id="gorefest-warning" style="display: none;">GOREFEST Warning: Enabling Gorefest will generate content with extreme, explicit, and pervasive graphic violence, dismemberment, detailed wounds, and visceral horror without any restraint. This mode is designed for the most mature audiences seeking the absolute limit of on-screen brutality and may be profoundly disturbing. PROCEED WITH UTMOST CAUTION.</div>
+      <div class="option-row">
+        <label for="absoluteBloodshedToggle">ABSOLUTE BLOODSHED</label>
+        <label class="switch">
+          <input type="checkbox" id="absoluteBloodshedToggle">
+          <span class="slider round"></span>
+        </label>
+      </div>
+      <div id="absolute-bloodshed-warning" style="display: none;">You already know what you're getting yourself into.</div>
+    </div>
+    <div class="options-section">
+      <h3>Miscellaneous Options</h3>
+      <div class="option-row">
+        <label for="profanityToggle">Profanity</label>
+        <label class="switch">
+          <input type="checkbox" id="profanityToggle">
+          <span class="slider round"></span>
+        </label>
+      </div>
+      
+      <div id="profanity-warning" style="display: none;">WARNING: Enabling Profanity will result in uncensored explicit language, strong expletives, and possibly offensive content. This mode is intended for mature audiences. PROCEED WITH CAUTION.</div>
+
+      <div class="option-row">
+        <label for="subplotsToggle">More Subplots</label>
+        <label class="switch">
+          <input type="checkbox" id="subplotsToggle">
+          <span class="slider round"></span>
+        </label>
+      </div>
+      <div id="subplots-warning" style="display: none;">Warning: Enabling Subplots will introduce additional minor plotlines that run alongside the main narrative, potentially increasing script complexity and length.</div>
+
+      <div class="option-row">
+        <label for="startLocationSelect">Choose Starting Location</label>
+        <select id="startLocationSelect">
+          <option value="Random">Random</option>
+          <!-- Locations will be dynamically populated here by JavaScript -->
+        </select>
+      </div>
+    </div>
+  </div>
+  <button id="generate">Generate Episode Script</button>
+  <div id="characters">
+    <div class="characters-header">
+      <h2>Select Characters</h2>
+      <button id="toggle-characters" class="toggle-button">-</button>
+    </div>
+    <button id="select-all-characters">Select All</button>
+    <button id="select-random-characters">Select Random</button>
+    <button id="unselect-all-characters">Unselect All</button>
+    <!-- Character list and section headers will be dynamically generated here -->
+    <div id="character-list-container">
+      <div id="character-list"></div>
+      <p id="placeholder">Loading Characters...</p>
+    </div>
+  </div>
+  <div id="output"></div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "react": "https://cdn.jsdelivr.net/npm/react@18/umd/react.development.js",
+        "react-dom": "https://cdn.jsdelivr.net/npm/react-dom@18/umd/react-dom.development.js",
+        "react-dom/client": "https://cdn.jsdelivr.net/npm/react-dom@18/client.development.js",
+        "@babel/standalone": "https://cdn.jsdelivr.net/npm/@babel/standalone/babel.min.js"
+      }
+    }
+  </script>
+  <script src="script.js" type="module"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+
+</html>

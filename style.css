@@ -1,0 +1,2209 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+
+body {
+  font-family: 'Fredoka', sans-serif; /* Changed font family */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  padding-top: 60px;
+  background: linear-gradient(to bottom right, #ffccdd, #cceeff);
+  color: #333;
+  min-height: 100vh;
+  margin: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode {
+  background: linear-gradient(to bottom right, #333, #1a1a1a);
+  color: #eee;
+}
+
+body.midnight-mode {
+  background: #000000;
+  color: #ffffff;
+}
+
+body.boxten-mode {
+  background: linear-gradient(to bottom right, #4b0082, #8a2be2); /* Indigo to BlueViolet */
+  color: #ffffff;
+}
+
+body.brightney-mode {
+  background: linear-gradient(to bottom right, #8b0000, #dc143c); /* DarkRed to Crimson */
+  color: #ffffff;
+}
+
+body.connie-mode {
+  background: linear-gradient(to bottom right, #add8e6, #87ceeb); /* LightBlue to SkyBlue */
+  color: #000000;
+}
+
+body.cosmo-mode {
+  background: linear-gradient(to bottom right, #8b4513, #a0522d); /* SaddleBrown to Sienna */
+  color: #ffffff;
+}
+
+body.finn-mode {
+  background: linear-gradient(to bottom right, #87ceeb, #4682b4); /* SkyBlue to SteelBlue */
+  color: #ffffff;
+}
+
+body.flutter-mode {
+  background: linear-gradient(to bottom right, #ffc0cb, #ff69b4); /* Pink to HotPink */
+  color: #000000;
+}
+
+body.gigi-mode {
+  background: linear-gradient(to bottom right, #dc143c, #b22222); /* Crimson to FireBrick */
+  color: #ffffff;
+}
+
+#themeContainer {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 100;
+    background-color: rgba(255, 255, 255, 0.7); /* Semi-transparent background */
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    display: flex; /* Use flexbox for alignment */
+    align-items: center; /* Center items vertically */
+    gap: 10px; /* Space between label and switch */
+}
+
+body.dark-mode #themeContainer {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+body.midnight-mode #themeContainer {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+body.boxten-mode #themeContainer {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+body.brightney-mode #themeContainer {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+body.connie-mode #themeContainer {
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+body.cosmo-mode #themeContainer {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+body.finn-mode #themeContainer {
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+body.flutter-mode #themeContainer {
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+body.gigi-mode #themeContainer {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+#themeContainer label {
+    font-weight: bold;
+    color: #333; /* Default light mode color */
+}
+
+body.dark-mode #themeContainer label {
+    color: #eee; /* Dark mode color */
+}
+
+body.midnight-mode #themeContainer label {
+    color: #ffffff; /* Midnight mode color */
+}
+
+body.boxten-mode #themeContainer label {
+    color: #ffffff;
+}
+
+body.brightney-mode #themeContainer label {
+    color: #ffffff;
+}
+
+body.connie-mode #themeContainer label {
+    color: #000000;
+}
+
+body.cosmo-mode #themeContainer label {
+    color: #ffffff;
+}
+
+body.finn-mode #themeContainer label {
+    color: #ffffff;
+}
+
+body.flutter-mode #themeContainer label {
+    color: #000000;
+}
+
+body.gigi-mode #themeContainer label {
+    color: #ffffff;
+}
+
+#themeSelector {
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-family: 'Fredoka', sans-serif;
+  background-color: white;
+  color: #333;
+}
+
+body.dark-mode #themeSelector {
+  background-color: #444;
+  color: #eee;
+  border-color: #666;
+}
+
+body.midnight-mode #themeSelector {
+  background-color: #222;
+  color: #fff;
+  border-color: #ffd700;
+}
+
+body.boxten-mode #themeSelector {
+  background-color: #3e2f5b; /* Dark blue */
+  color: #ffffff;
+  border-color: #00ffff; /* Cyan */
+}
+
+body.brightney-mode #themeSelector {
+  background-color: #6a0000; /* Dark red */
+  color: #ffffff;
+  border-color: #ffffff; /* White */
+}
+
+body.connie-mode #themeSelector {
+  background-color: #f0f8ff; /* AliceBlue */
+  color: #000000;
+  border-color: #ffffff; /* White */
+}
+
+body.cosmo-mode #themeSelector {
+  background-color: #654321; /* Dark brown */
+  color: #ffffff;
+  border-color: #ffc0cb; /* Pink */
+}
+
+body.finn-mode #themeSelector {
+  background-color: #4682b4; /* SteelBlue */
+  color: #ffffff;
+  border-color: #ffa500; /* Orange */
+}
+
+body.flutter-mode #themeSelector {
+  background-color: #ffe4e1; /* MistyRose */
+  color: #000000;
+  border-color: #00ffff; /* Cyan */
+}
+
+body.gigi-mode #themeSelector {
+  background-color: #a52a2a; /* Brown */
+  color: #ffffff;
+  border-color: #00ffff; /* Cyan */
+}
+
+.floating-button {
+    position: absolute;
+    top: 75px; /* Adjust this value to position it right below the theme selector */
+    right: 20px; /* Align with theme selector */
+    z-index: 100;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #8a2be2;
+    color: white;
+    border: none;
+    font-size: 1.5em;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.floating-button:hover {
+    background-color: #6a1b9a;
+    transform: scale(1.05);
+}
+
+.floating-button:active {
+    transform: scale(0.95);
+}
+
+body.dark-mode .floating-button {
+    background-color: #9370db; /* Lavender */
+    box-shadow: 0 2px 5px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .floating-button:hover {
+    background-color: #7b68ee; /* MediumSlateBlue */
+}
+
+body.midnight-mode .floating-button {
+    background-color: #ffd700; /* Gold */
+    color: #000;
+    box-shadow: 0 2px 5px rgba(255, 255, 255, 0.2);
+}
+
+body.midnight-mode .floating-button:hover {
+    background-color: #f0c400; /* Darker Gold */
+}
+
+body.boxten-mode .floating-button {
+    background-color: #00ffff; /* Cyan */
+    color: #4b0082; /* Indigo */
+}
+
+body.boxten-mode .floating-button:hover {
+    background-color: #00e0e0; /* Light cyan */
+}
+
+body.brightney-mode .floating-button {
+    background-color: #ffffff; /* White */
+    color: #8b0000; /* Dark red */
+}
+
+body.brightney-mode .floating-button:hover {
+    background-color: #f0f0f0; /* Light grey */
+}
+
+body.connie-mode .floating-button {
+    background-color: #ffffff; /* White */
+    color: #87ceeb; /* SkyBlue */
+}
+
+body.connie-mode .floating-button:hover {
+    background-color: #f0f8ff; /* AliceBlue */
+}
+
+body.cosmo-mode .floating-button {
+    background-color: #ffc0cb; /* Pink */
+    color: #8b4513; /* SaddleBrown */
+}
+
+body.cosmo-mode .floating-button:hover {
+    background-color: #ffb6c1; /* LightPink */
+}
+
+body.finn-mode .floating-button {
+    background-color: #ffa500; /* Orange */
+    color: #4682b4; /* SteelBlue */
+}
+
+body.finn-mode .floating-button:hover {
+    background-color: #ff8c00; /* DarkOrange */
+}
+
+body.flutter-mode .floating-button {
+    background-color: #00ffff; /* Cyan */
+    color: #ff69b4; /* HotPink */
+}
+
+body.flutter-mode .floating-button:hover {
+    background-color: #00e5e5;
+}
+
+body.gigi-mode .floating-button {
+    background-color: #00ffff; /* Cyan */
+    color: #dc143c; /* Crimson */
+}
+
+body.gigi-mode .floating-button:hover {
+    background-color: #00e5e5;
+}
+
+#logo {
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #ff69b4;
+  text-align: center;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+body.dark-mode h1 {
+    color: #9370db; /* Lavender */
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.1);
+}
+
+body.midnight-mode h1 {
+    color: #ffd700; /* Gold */
+    text-shadow: 2px 2px 4px rgba(255, 255, 0, 0.2);
+}
+
+body.boxten-mode h1 {
+    color: #00ffff; /* Cyan */
+}
+
+body.brightney-mode h1 {
+    color: #ffffff; /* White */
+}
+
+body.connie-mode h1 {
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+body.cosmo-mode h1 {
+    color: #ffc0cb; /* Pink */
+}
+
+body.finn-mode h1 {
+    color: #ffa500; /* Orange */
+}
+
+body.flutter-mode h1 {
+    color: #00ffff; /* Cyan */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+body.gigi-mode h1 {
+    color: #00ffff; /* Cyan */
+}
+
+textarea {
+  width: 90%;
+  max-width: 600px;
+  height: 150px;
+  margin-bottom: 15px;
+  padding: 15px;
+  border: 2px solid #ffb347;
+  border-radius: 15px;
+  font-size: 16px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  resize: vertical;
+  background-color: #fff9c4;
+  font-family: 'Fredoka', sans-serif; /* Changed font family */
+  color: #333;
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode textarea {
+    background-color: #2a2a2a;
+    border-color: #8b4513; /* SaddleBrown */
+    color: #eee;
+}
+
+body.midnight-mode textarea {
+    background-color: #1a1a1a;
+    border-color: #ffd700;
+    color: #ffffff;
+}
+
+body.boxten-mode textarea {
+    background-color: #3e2f5b; /* Dark blue */
+    border-color: #00ffff; /* Cyan */
+    color: #ffffff;
+}
+
+body.brightney-mode textarea {
+    background-color: #6a0000; /* Dark red */
+    border-color: #ffffff; /* White */
+    color: #ffffff;
+}
+
+body.connie-mode textarea {
+    background-color: #f0f8ff; /* AliceBlue */
+    border-color: #ffffff; /* White */
+    color: #000000;
+}
+
+body.cosmo-mode textarea {
+    background-color: #654321; /* Dark brown */
+    border-color: #ffc0cb; /* Pink */
+    color: #ffffff;
+}
+
+body.finn-mode textarea {
+    background-color: #4682b4; /* SteelBlue */
+    border-color: #ffa500; /* Orange */
+    color: #ffffff;
+}
+
+body.flutter-mode textarea {
+    background-color: #ffe4e1; /* MistyRose */
+    border-color: #00ffff; /* Cyan */
+    color: #000000;
+}
+
+body.gigi-mode textarea {
+    background-color: #a52a2a; /* Brown */
+    border-color: #00ffff; /* Cyan */
+    color: #ffffff;
+}
+
+body.dark-mode textarea::placeholder {
+    color: #bbb;
+}
+
+body.midnight-mode textarea::placeholder {
+    color: #ccc;
+}
+
+body.boxten-mode textarea::placeholder {
+    color: #bbbbff; /* Light cyan */
+}
+
+body.brightney-mode textarea::placeholder {
+    color: #ffcccc; /* Light red */
+}
+
+body.connie-mode textarea::placeholder {
+    color: #555;
+}
+
+body.cosmo-mode textarea::placeholder {
+    color: #ffdddd; /* Light pink */
+}
+
+body.finn-mode textarea::placeholder {
+    color: #add8e6; /* LightBlue */
+}
+
+body.flutter-mode textarea::placeholder {
+    color: #555;
+}
+
+body.gigi-mode textarea::placeholder {
+    color: #ffcccc; /* Light red */
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 18px;
+  background-color: #8a2be2;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin-top: 15px;
+  font-weight: bold;
+  font-family: 'Fredoka', sans-serif; /* Changed font family */
+}
+
+button:hover {
+  background-color: #6a1b9a;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+body.dark-mode button {
+    background-color: #9370db; /* Lavender */
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode button:hover {
+    background-color: #7b68ee; /* MediumSlateBlue */
+}
+
+body.midnight-mode button {
+    background-color: #ffd700;
+    color: #000000;
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+}
+
+body.midnight-mode button:hover {
+    background-color: #f0c400;
+}
+
+body.boxten-mode button {
+    background-color: #00ffff; /* Cyan */
+    color: #4b0082; /* Indigo */
+}
+
+body.boxten-mode button:hover {
+    background-color: #00e0e0; /* Light cyan */
+}
+
+body.brightney-mode button {
+    background-color: #ffffff; /* White */
+    color: #8b0000; /* Dark red */
+}
+
+body.brightney-mode button:hover {
+    background-color: #f0f0f0; /* Light grey */
+}
+
+body.connie-mode button {
+    background-color: #ffffff; /* White */
+    color: #87ceeb; /* SkyBlue */
+}
+
+body.connie-mode button:hover {
+    background-color: #f0f8ff; /* AliceBlue */
+}
+
+body.cosmo-mode button {
+    background-color: #ffc0cb; /* Pink */
+    color: #8b4513; /* SaddleBrown */
+}
+
+body.cosmo-mode button:hover {
+    background-color: #ffb6c1; /* LightPink */
+}
+
+body.finn-mode button {
+    background-color: #ffa500; /* Orange */
+    color: #ffffff;
+}
+
+body.finn-mode button:hover {
+    background-color: #ff8c00; /* DarkOrange */
+}
+
+body.flutter-mode button {
+    background-color: #00ffff; /* Cyan */
+    color: #000000;
+}
+
+body.flutter-mode button:hover {
+    background-color: #00e5e5;
+}
+
+body.gigi-mode button {
+    background-color: #00ffff; /* Cyan */
+    color: #b22222; /* FireBrick */
+}
+
+body.gigi-mode button:hover {
+    background-color: #00e5e5;
+}
+
+#options {
+  width: 90%;
+  max-width: 600px;
+  margin-top: 15px;
+  padding: 15px 20px;
+  border: 1px solid #a5d6a7;
+  border-radius: 15px;
+  background-color: #e8f5e9;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+body.dark-mode #options {
+    background-color: #223322; /* Darker green */
+    border-color: #384d38;
+}
+
+body.midnight-mode #options {
+    background-color: #111111;
+    border-color: #444444;
+}
+
+body.boxten-mode #options {
+    background-color: #3e2f5b; /* Dark blue */
+    border-color: #00ffff; /* Cyan */
+}
+
+body.brightney-mode #options {
+    background-color: #6a0000; /* Dark red */
+    border-color: #ffffff; /* White */
+}
+
+body.connie-mode #options {
+    background-color: #e0ffff; /* LightCyan */
+    border-color: #ffffff; /* White */
+}
+
+body.cosmo-mode #options {
+    background-color: #654321; /* Dark brown */
+    border-color: #ffc0cb; /* Pink */
+}
+
+body.finn-mode #options {
+    background-color: #4682b4; /* SteelBlue */
+    border-color: #ffa500; /* Orange */
+}
+
+body.flutter-mode #options {
+    background-color: #ffe4e1; /* MistyRose */
+    border-color: #00ffff; /* Cyan */
+}
+
+body.gigi-mode #options {
+    background-color: #a52a2a; /* Brown */
+    border-color: #00ffff; /* Cyan */
+}
+
+.options-section {
+  border: 1px solid #b39ddb; /* Light purple border for sections */
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  background-color: #f3e5f5; /* Very light purple background */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+body.dark-mode .options-section {
+  background-color: #3a2b4d; /* Dark purple */
+  border-color: #5e35b1; /* Medium purple */
+}
+
+body.midnight-mode .options-section {
+  background-color: #222222;
+  border-color: #ffd700;
+}
+
+body.boxten-mode .options-section {
+  background-color: #483d8b; /* Dark blue */
+  border-color: #9370db; /* Medium purple */
+}
+
+body.brightney-mode .options-section {
+  background-color: #a52a2a; /* Dark red */
+  border-color: #cd5c5c; /* Medium red */
+}
+
+body.connie-mode .options-section {
+  background-color: #f0f8ff; /* AliceBlue */
+  border-color: #b0e0e6; /* PowderBlue */
+}
+
+body.cosmo-mode .options-section {
+  background-color: #805b3e; /* Lighter brown */
+  border-color: #d2691e; /* Chocolate */
+}
+
+body.finn-mode .options-section {
+  background-color: #5f9ea0; /* CadetBlue */
+  border-color: #b0c4de; /* LightSteelBlue */
+}
+
+body.flutter-mode .options-section {
+  background-color: #ffebf0; /* LavenderBlush */
+  border-color: #e0ffff; /* LightCyan */
+}
+
+body.gigi-mode .options-section {
+  background-color: #cd5c5c; /* IndianRed */
+  border-color: #e0ffff; /* LightCyan */
+}
+
+.options-section h3 {
+  color: #5e35b1; /* Medium purple */
+  margin-top: 0;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #d1c4e9; /* Very light grey-purple */
+  padding-bottom: 5px;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+body.dark-mode .options-section h3 {
+  color: #d1c4e9; /* Very light grey-purple */
+  border-color: #5e35b1; /* Medium purple */
+}
+
+body.midnight-mode .options-section h3 {
+  color: #ffd700;
+  border-color: #444444;
+}
+
+body.boxten-mode .options-section h3 {
+  color: #00ffff; /* Cyan */
+  border-color: #9370db; /* Medium purple */
+}
+
+body.brightney-mode .options-section h3 {
+  color: #ffffff; /* White */
+  border-color: #cd5c5c; /* Medium red */
+}
+
+body.connie-mode .options-section h3 {
+  color: #4682b4; /* SteelBlue */
+  border-color: #b0e0e6; /* PowderBlue */
+}
+
+body.cosmo-mode .options-section h3 {
+  color: #ffc0cb; /* Pink */
+  border-color: #d2691e; /* Chocolate */
+}
+
+body.finn-mode .options-section h3 {
+  color: #ffa500; /* Orange */
+  border-color: #b0c4de; /* LightSteelBlue */
+}
+
+body.flutter-mode .options-section h3 {
+  color: #008b8b; /* DarkCyan */
+  border-color: #e0ffff; /* LightCyan */
+}
+
+body.gigi-mode .options-section h3 {
+  color: #00ffff; /* Cyan */
+  border-color: #e0ffff; /* LightCyan */
+}
+
+.option-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 10px; /* Added spacing between toggle rows */
+}
+
+#options label {
+  font-weight: bold;
+  color: #2e7d32; /* Dark green */
+  margin-right: 10px;
+}
+
+body.dark-mode #options label {
+    color: #a5d6a7; /* Light green */
+}
+
+body.midnight-mode #options label {
+    color: #eeeeee;
+}
+
+body.boxten-mode #options label {
+    color: #ffffff; /* White */
+}
+
+body.brightney-mode #options label {
+    color: #ffffff; /* White */
+}
+
+body.connie-mode #options label {
+    color: #000000; /* Black */
+}
+
+body.cosmo-mode #options label {
+    color: #ffffff; /* White */
+}
+
+body.finn-mode #options label {
+    color: #ffffff; /* White */
+}
+
+body.flutter-mode #options label {
+    color: #000000; /* Black */
+}
+
+body.gigi-mode #options label {
+    color: #ffffff; /* White */
+}
+
+#violent-mode-warning,
+#very-violent-mode-warning,
+#ultraviolence-warning,
+#marathon-script-warning,
+#gorefest-warning,
+#profanity-warning,
+#ultrascript-warning,
+#subplots-warning,
+#absolute-bloodshed-warning {
+  font-size: 0.9em;
+  color: #c62828; /* Dark red */
+  margin-top: 5px;
+  padding: 10px;
+  background-color: #ffcdd2; /* Light red */
+  border: 1px solid #ef9a9a; /* Lighter red */
+  border-radius: 8px;
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.warning-message { /* Class for warning messages, adding red border */
+  border: 2px solid #d32f2f !important; /* Darker red, !important to override other borders */
+}
+
+body.dark-mode #violent-mode-warning,
+body.dark-mode #very-violent-mode-warning,
+body.dark-mode #ultraviolence-warning,
+body.dark-mode #marathon-script-warning,
+body.dark-mode #gorefest-warning,
+body.dark-mode #profanity-warning,
+body.dark-mode #ultrascript-warning,
+body.dark-mode #subplots-warning,
+body.dark-mode #absolute-bloodshed-warning {
+    background-color: #5a1212; /* Even darker red */
+    border-color: #7f1c1c;
+    color: #ffcdd2; /* Light red */
+}
+
+body.midnight-mode #violent-mode-warning,
+body.midnight-mode #very-violent-mode-warning,
+body.midnight-mode #ultraviolence-warning,
+body.midnight-mode #marathon-script-warning,
+body.midnight-mode #gorefest-warning,
+body.midnight-mode #profanity-warning,
+body.midnight-mode #ultrascript-warning,
+body.midnight-mode #subplots-warning,
+body.midnight-mode #absolute-bloodshed-warning {
+    background-color: #330000;
+    border-color: #ff0000;
+    color: #ffdddd;
+}
+
+body.boxten-mode #violent-mode-warning,
+body.boxten-mode #very-violent-mode-warning,
+body.boxten-mode #ultraviolence-warning,
+body.boxten-mode #marathon-script-warning,
+body.boxten-mode #gorefest-warning,
+body.boxten-mode #profanity-warning,
+body.boxten-mode #ultrascript-warning,
+body.boxten-mode #subplots-warning,
+body.boxten-mode #absolute-bloodshed-warning {
+    background-color: #5a1212; /* Even darker red */
+    border-color: #7f1c1c;
+    color: #ffcdd2; /* Light red */
+}
+
+body.brightney-mode #violent-mode-warning,
+body.brightney-mode #very-violent-mode-warning,
+body.brightney-mode #ultraviolence-warning,
+body.brightney-mode #marathon-script-warning,
+body.brightney-mode #gorefest-warning,
+body.brightney-mode #profanity-warning,
+body.brightney-mode #ultrascript-warning,
+body.brightney-mode #subplots-warning,
+body.brightney-mode #absolute-bloodshed-warning {
+    background-color: #5a1212; /* Even darker red */
+    border-color: #7f1c1c;
+    color: #ffcdd2; /* Light red */
+}
+
+body.connie-mode #violent-mode-warning,
+body.connie-mode #very-violent-mode-warning,
+body.connie-mode #ultraviolence-warning,
+body.connie-mode #marathon-script-warning,
+body.connie-mode #gorefest-warning,
+body.connie-mode #profanity-warning,
+body.connie-mode #ultrascript-warning,
+body.connie-mode #subplots-warning,
+body.connie-mode #absolute-bloodshed-warning {
+    background-color: #ffcdd2; /* Light red */
+    border-color: #ef9a9a;
+    color: #c62828; /* Dark red */
+}
+
+body.cosmo-mode #violent-mode-warning,
+body.cosmo-mode #very-violent-mode-warning,
+body.cosmo-mode #ultraviolence-warning,
+body.cosmo-mode #marathon-script-warning,
+body.cosmo-mode #gorefest-warning,
+body.cosmo-mode #profanity-warning,
+body.cosmo-mode #ultrascript-warning,
+body.cosmo-mode #subplots-warning,
+body.cosmo-mode #absolute-bloodshed-warning {
+    background-color: #5a1212; /* Even darker red */
+    border-color: #7f1c1c;
+    color: #ffcdd2; /* Light red */
+}
+
+body.finn-mode #violent-mode-warning,
+body.finn-mode #very-violent-mode-warning,
+body.finn-mode #ultraviolence-warning,
+body.finn-mode #marathon-script-warning,
+body.finn-mode #gorefest-warning,
+body.finn-mode #profanity-warning,
+body.finn-mode #ultrascript-warning,
+body.finn-mode #subplots-warning,
+body.finn-mode #absolute-bloodshed-warning {
+    background-color: #5a1212; /* Even darker red */
+    border-color: #7f1c1c;
+    color: #ffcdd2; /* Light red */
+}
+
+body.flutter-mode #violent-mode-warning,
+body.flutter-mode #very-violent-mode-warning,
+body.flutter-mode #ultraviolence-warning,
+body.flutter-mode #marathon-script-warning,
+body.flutter-mode #gorefest-warning,
+body.flutter-mode #profanity-warning,
+body.flutter-mode #ultrascript-warning,
+body.flutter-mode #subplots-warning,
+body.flutter-mode #absolute-bloodshed-warning {
+    background-color: #ffcdd2; /* Light red */
+    border-color: #ef9a9a;
+    color: #c62828; /* Dark red */
+}
+
+body.gigi-mode #violent-mode-warning,
+body.gigi-mode #very-violent-mode-warning,
+body.gigi-mode #ultraviolence-warning,
+body.gigi-mode #marathon-script-warning,
+body.gigi-mode #gorefest-warning,
+body.gigi-mode #profanity-warning,
+body.gigi-mode #ultrascript-warning,
+body.gigi-mode #subplots-warning,
+body.gigi-mode #absolute-bloodshed-warning {
+    background-color: #5a1212; /* Even darker red */
+    border-color: #7f1c1c;
+    color: #ffcdd2; /* Light red */
+}
+
+#characters,
+#output {
+  width: 90%;
+  max-width: 600px;
+  margin-top: 25px;
+  padding: 20px;
+  border: 1px solid #b39ddb; /* Light purple */
+  border-radius: 15px;
+  background-color: #ede7f6; /* Very light purple */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+body.dark-mode #characters,
+body.dark-mode #output {
+    background-color: #3a2b4d; /* Dark purple */
+    border-color: #5e35b1; /* Medium purple */
+}
+
+body.midnight-mode #characters,
+body.midnight-mode #output {
+    background-color: #111111;
+    border-color: #ffd700;
+}
+
+body.boxten-mode #characters,
+body.boxten-mode #output {
+    background-color: #3e2f5b; /* Dark blue */
+    border-color: #00ffff; /* Cyan */
+}
+
+body.brightney-mode #characters,
+body.brightney-mode #output {
+    background-color: #6a0000; /* Dark red */
+    border-color: #ffffff; /* White */
+}
+
+body.connie-mode #characters,
+body.connie-mode #output {
+    background-color: #f0f8ff; /* AliceBlue */
+    border-color: #ffffff; /* White */
+}
+
+body.cosmo-mode #characters,
+body.cosmo-mode #output {
+    background-color: #654321; /* Dark brown */
+    border-color: #ffc0cb; /* Pink */
+}
+
+body.finn-mode #characters,
+body.finn-mode #output {
+    background-color: #4682b4; /* SteelBlue */
+    border-color: #ffa500; /* Orange */
+}
+
+body.flutter-mode #characters,
+body.flutter-mode #output {
+    background-color: #ffe4e1; /* MistyRose */
+    border-color: #00ffff; /* Cyan */
+}
+
+body.gigi-mode #characters,
+body.gigi-mode #output {
+    background-color: #a52a2a; /* Brown */
+    border-color: #00ffff; /* Cyan */
+}
+
+#characters h2 {
+  color: #5e35b1; /* Medium purple */
+  margin-top: 0;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #d1bee7; /* Very light grey-purple */
+  padding-bottom: 10px;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+body.dark-mode #characters h2 {
+    color: #d1c4e9; /* Very light grey-purple */
+    border-color: #5e35b1; /* Medium purple */
+}
+
+body.midnight-mode #characters h2 {
+    color: #ffd700;
+    border-color: #444444;
+}
+
+body.boxten-mode #characters h2 {
+    color: #00ffff; /* Cyan */
+    border-color: #9370db; /* Medium purple */
+}
+
+body.brightney-mode #characters h2 {
+    color: #ffffff; /* White */
+    border-color: #cd5c5c; /* Medium red */
+}
+
+body.connie-mode #characters h2 {
+    color: #4682b4; /* SteelBlue */
+    border-color: #b0e0e6; /* PowderBlue */
+}
+
+body.cosmo-mode #characters h2 {
+    color: #ffc0cb; /* Pink */
+    border-color: #d2691e; /* Chocolate */
+}
+
+body.finn-mode #characters h2 {
+    color: #ffa500; /* Orange */
+    border-color: #b0c4de; /* LightSteelBlue */
+}
+
+body.flutter-mode #characters h2 {
+    color: #008b8b; /* DarkCyan */
+    border-color: #e0ffff; /* LightCyan */
+}
+
+body.gigi-mode #characters h2 {
+    color: #00ffff; /* Cyan */
+    border-color: #e0ffff; /* LightCyan */
+}
+
+.characters-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #d1bee7; /* Very light grey-purple */
+  padding-bottom: 10px;
+  transition: border-color 0.3s ease;
+}
+
+body.dark-mode .characters-header {
+    border-color: #5e35b1; /* Medium purple */
+}
+
+body.midnight-mode .characters-header {
+    border-color: #444444;
+}
+
+body.boxten-mode .characters-header {
+    border-color: #9370db; /* Medium purple */
+}
+
+body.brightney-mode .characters-header {
+    border-color: #cd5c5c; /* Medium red */
+}
+
+body.connie-mode .characters-header {
+    border-color: #b0e0e6; /* PowderBlue */
+}
+
+body.cosmo-mode .characters-header {
+    border-color: #d2691e; /* Chocolate */
+}
+
+body.finn-mode .characters-header {
+    border-color: #b0c4de; /* LightSteelBlue */
+}
+
+body.flutter-mode .characters-header {
+    border-color: #e0ffff; /* LightCyan */
+}
+
+body.gigi-mode .characters-header {
+    border-color: #e0ffff; /* LightCyan */
+}
+
+.characters-header h2 {
+  margin: 0;
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* Updated style for the toggle button */
+.toggle-button {
+  background-color: #ab47cc; /* A shade of purple */
+  color: white;
+  border: none;
+  border-radius: 50%; /* Make it round */
+  width: 30px; /* Fixed width */
+  height: 30px;
+  font-size: 1.2em; /* Adjust font size */
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0;
+  margin-top: 0;
+  display: flex; /* Use flexbox to center content */
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease, transform 0.1s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.toggle-button:hover {
+  background-color: #8e24aa; /* Darker purple on hover */
+  transform: scale(1.05); /* Slightly enlarge on hover */
+}
+
+.toggle-button:active {
+    transform: scale(0.95); /* Shrink slightly when clicked */
+}
+
+body.dark-mode .toggle-button {
+    background-color: #d1c4e9; /* Very light grey-purple */
+    color: #3a2b4d; /* Dark purple */
+    box-shadow: 0 2px 4px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .toggle-button:hover {
+    background-color: #b39ddb; /* Light purple */
+    color: #3a2b4d; /* Dark purple */
+}
+
+body.midnight-mode .toggle-button {
+    background-color: #ffd700;
+    color: #000000;
+    box-shadow: 0 2px 4px rgba(255, 255, 255, 0.1);
+}
+
+body.midnight-mode .toggle-button:hover {
+    background-color: #f0c400;
+    color: #000000;
+}
+
+body.boxten-mode .toggle-button {
+    background-color: #00ffff; /* Cyan */
+    color: #4b0082; /* Indigo */
+}
+
+body.boxten-mode .toggle-button:hover {
+    background-color: #00e0e0; /* Light cyan */
+}
+
+body.brightney-mode .toggle-button {
+    background-color: #ffffff; /* White */
+    color: #8b0000; /* Dark red */
+}
+
+body.brightney-mode .toggle-button:hover {
+    background-color: #f0f0f0; /* Light grey */
+}
+
+body.connie-mode .toggle-button {
+    background-color: #ffffff; /* White */
+    color: #87ceeb; /* SkyBlue */
+}
+
+body.connie-mode .toggle-button:hover {
+    background-color: #f0f8ff; /* AliceBlue */
+}
+
+body.cosmo-mode .toggle-button {
+    background-color: #ffc0cb; /* Pink */
+    color: #8b4513; /* SaddleBrown */
+}
+
+body.cosmo-mode .toggle-button:hover {
+    background-color: #ffb6c1; /* LightPink */
+}
+
+body.finn-mode .toggle-button {
+    background-color: #ffa500; /* Orange */
+    color: #ffffff;
+}
+
+body.finn-mode .toggle-button:hover {
+    background-color: #ff8c00; /* DarkOrange */
+}
+
+body.flutter-mode .toggle-button {
+    background-color: #00ffff; /* Cyan */
+    color: #000000;
+}
+
+body.flutter-mode .toggle-button:hover {
+    background-color: #00e5e5;
+}
+
+body.gigi-mode .toggle-button {
+    background-color: #00ffff; /* Cyan */
+    color: #b22222; /* FireBrick */
+}
+
+body.gigi-mode .toggle-button:hover {
+    background-color: #00e5e5;
+}
+
+#select-all-characters { /* New button style */
+  margin-top: 0; /* Adjust margin */
+  margin-bottom: 15px;
+  padding: 8px 16px;
+  font-size: 1em;
+  background-color: #ab47bc; /* Light purple */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  font-family: 'Fredoka', sans-serif; /* Changed font family */
+}
+
+#select-all-characters:hover {
+    background-color: #8e24aa; /* Darker purple */
+}
+
+body.dark-mode #select-all-characters {
+    background-color: #d1c4e9; /* Very light grey-purple */
+    color: #3a2b4d; /* Dark purple */
+}
+
+body.dark-mode #select-all-characters:hover {
+    background-color: #b39ddb; /* Light purple */
+    color: #3a2b4d; /* Dark purple */
+}
+
+body.midnight-mode #select-all-characters {
+    background-color: #ffd700;
+    color: #000000;
+}
+
+body.midnight-mode #select-all-characters:hover {
+    background-color: #f0c400;
+}
+
+body.boxten-mode #select-all-characters {
+    background-color: #00ffff; /* Cyan */
+    color: #4b0082; /* Indigo */
+}
+
+body.boxten-mode #select-all-characters:hover {
+    background-color: #00e0e0; /* Light cyan */
+}
+
+body.brightney-mode #select-all-characters {
+    background-color: #ffffff; /* White */
+    color: #8b0000; /* Dark red */
+}
+
+body.brightney-mode #select-all-characters:hover {
+    background-color: #f0f0f0; /* Light grey */
+}
+
+body.connie-mode #select-all-characters {
+    background-color: #ffffff; /* White */
+    color: #87ceeb; /* SkyBlue */
+}
+
+body.connie-mode #select-all-characters:hover {
+    background-color: #f0f8ff; /* AliceBlue */
+}
+
+body.cosmo-mode #select-all-characters {
+    background-color: #ffc0cb; /* Pink */
+    color: #8b4513; /* SaddleBrown */
+}
+
+body.cosmo-mode #select-all-characters:hover {
+    background-color: #ffb6c1; /* LightPink */
+}
+
+body.finn-mode #select-all-characters {
+    background-color: #ffa500; /* Orange */
+    color: #ffffff;
+}
+
+body.finn-mode #select-all-characters:hover {
+    background-color: #ff8c00; /* DarkOrange */
+}
+
+body.flutter-mode #select-all-characters {
+    background-color: #00ffff; /* Cyan */
+    color: #000000;
+}
+
+body.flutter-mode #select-all-characters:hover {
+    background-color: #00e5e5;
+}
+
+body.gigi-mode #select-all-characters {
+    background-color: #00ffff; /* Cyan */
+    color: #b22222; /* FireBrick */
+}
+
+body.gigi-mode #select-all-characters:hover {
+    background-color: #00e5e5;
+}
+
+#select-random-characters { /* New button style */
+  margin-top: 0; /* Adjust margin */
+  margin-bottom: 15px;
+  margin-left: 10px; /* Add some space between Select All and Select Random */
+  padding: 8px 16px;
+  font-size: 1em;
+  background-color: #ab47bc; /* Light purple */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  font-family: 'Fredoka', sans-serif; /* Changed font family */
+}
+
+#select-random-characters:hover {
+    background-color: #8e24aa; /* Darker purple */
+}
+
+body.dark-mode #select-random-characters {
+    background-color: #d1c4e9; /* Very light grey-purple */
+    color: #3a2b4d; /* Dark purple */
+}
+
+body.dark-mode #select-random-characters:hover {
+    background-color: #b39ddb; /* Light purple */
+    color: #3a2b4d; /* Dark purple */
+}
+
+body.midnight-mode #select-random-characters {
+    background-color: #ffd700;
+    color: #000000;
+}
+
+body.midnight-mode #select-random-characters:hover {
+    background-color: #f0c400;
+}
+
+body.boxten-mode #select-random-characters {
+    background-color: #00ffff; /* Cyan */
+    color: #4b0082; /* Indigo */
+}
+
+body.boxten-mode #select-random-characters:hover {
+    background-color: #00e0e0; /* Light cyan */
+}
+
+body.brightney-mode #select-random-characters {
+    background-color: #ffffff; /* White */
+    color: #8b0000; /* Dark red */
+}
+
+body.brightney-mode #select-random-characters:hover {
+    background-color: #f0f0f0; /* Light grey */
+}
+
+body.connie-mode #select-random-characters {
+    background-color: #ffffff; /* White */
+    color: #87ceeb; /* SkyBlue */
+}
+
+body.connie-mode #select-random-characters:hover {
+    background-color: #f0f8ff; /* AliceBlue */
+}
+
+body.cosmo-mode #select-random-characters {
+    background-color: #ffc0cb; /* Pink */
+    color: #8b4513; /* SaddleBrown */
+}
+
+body.cosmo-mode #select-random-characters:hover {
+    background-color: #ffb6c1; /* LightPink */
+}
+
+body.finn-mode #select-random-characters {
+    background-color: #ffa500; /* Orange */
+    color: #ffffff;
+}
+
+body.finn-mode #select-random-characters:hover {
+    background-color: #ff8c00; /* DarkOrange */
+}
+
+body.flutter-mode #select-random-characters {
+    background-color: #00ffff; /* Cyan */
+    color: #000000;
+}
+
+body.flutter-mode #select-random-characters:hover {
+    background-color: #00e5e5;
+}
+
+body.gigi-mode #select-random-characters {
+    background-color: #00ffff; /* Cyan */
+    color: #b22222; /* FireBrick */
+}
+
+body.gigi-mode #select-random-characters:hover {
+    background-color: #00e5e5;
+}
+
+#unselect-all-characters { /* New button style for Unselect All */
+  margin-top: 0;
+  margin-bottom: 15px;
+  margin-left: 10px; /* Space from select random */
+  padding: 8px 16px;
+  font-size: 1em;
+  background-color: #ab47bc; /* Light purple */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  font-family: 'Fredoka', sans-serif;
+}
+
+#unselect-all-characters:hover {
+    background-color: #8e24aa; /* Darker purple */
+}
+
+body.dark-mode #unselect-all-characters {
+    background-color: #d1c4e9; /* Very light grey-purple */
+    color: #3a2b4d; /* Dark purple */
+}
+
+body.dark-mode #unselect-all-characters:hover {
+    background-color: #b39ddb; /* Light purple */
+    color: #3a2b4d; /* Dark purple */
+}
+
+body.midnight-mode #unselect-all-characters {
+    background-color: #ffd700;
+    color: #000000;
+}
+
+body.midnight-mode #unselect-all-characters:hover {
+    background-color: #f0c400;
+}
+
+body.boxten-mode #unselect-all-characters {
+    background-color: #00ffff; /* Cyan */
+    color: #4b0082; /* Indigo */
+}
+
+body.boxten-mode #unselect-all-characters:hover {
+    background-color: #00e0e0; /* Light cyan */
+}
+
+body.brightney-mode #unselect-all-characters {
+    background-color: #ffffff; /* White */
+    color: #8b0000; /* Dark red */
+}
+
+body.brightney-mode #unselect-all-characters:hover {
+    background-color: #f0f0f0; /* Light grey */
+}
+
+body.connie-mode #unselect-all-characters {
+    background-color: #ffffff; /* White */
+    color: #87ceeb; /* SkyBlue */
+}
+
+body.connie-mode #unselect-all-characters:hover {
+    background-color: #f0f8ff; /* AliceBlue */
+}
+
+body.cosmo-mode #unselect-all-characters {
+    background-color: #ffc0cb; /* Pink */
+    color: #8b4513; /* SaddleBrown */
+}
+
+body.cosmo-mode #unselect-all-characters:hover {
+    background-color: #ffb6c1; /* LightPink */
+}
+
+body.finn-mode #unselect-all-characters {
+    background-color: #ffa500; /* Orange */
+    color: #ffffff;
+}
+
+body.finn-mode #unselect-all-characters:hover {
+    background-color: #ff8c00; /* DarkOrange */
+}
+
+body.flutter-mode #unselect-all-characters {
+    background-color: #00ffff; /* Cyan */
+    color: #000000;
+}
+
+body.flutter-mode #unselect-all-characters:hover {
+    background-color: #00e5e5;
+}
+
+body.gigi-mode #unselect-all-characters {
+    background-color: #00ffff; /* Cyan */
+    color: #b22222; /* FireBrick */
+}
+
+body.gigi-mode #unselect-all-characters:hover {
+    background-color: #00e5e5;
+}
+
+#character-list-container.collapsed {
+  display: none;
+}
+
+.character-section-header {
+  color: #7b1fa2; /* Purple */
+  margin-top: 20px;
+  margin-bottom: 10px;
+  border-bottom: 1px dashed #e1bee7; /* Lighter purple */
+  padding-bottom: 5px;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+body.dark-mode .character-section-header {
+    color: #e1bee7; /* Lighter purple */
+    border-color: #7b1fa2; /* Purple */
+}
+
+body.midnight-mode .character-section-header {
+    color: #ffd700;
+    border-color: #444444;
+}
+
+body.boxten-mode .character-section-header {
+    color: #00ffff; /* Cyan */
+    border-color: #9370db; /* Medium purple */
+}
+
+body.brightney-mode .character-section-header {
+    color: #ffffff; /* White */
+    border-color: #cd5c5c; /* Medium red */
+}
+
+body.connie-mode .character-section-header {
+    color: #4682b4; /* SteelBlue */
+    border-color: #b0e0e6; /* PowderBlue */
+}
+
+body.cosmo-mode .character-section-header {
+    color: #ffc0cb; /* Pink */
+    border-color: #d2691e; /* Chocolate */
+}
+
+body.finn-mode .character-section-header {
+    color: #ffa500; /* Orange */
+    border-color: #b0c4de; /* LightSteelBlue */
+}
+
+body.flutter-mode .character-section-header {
+    color: #008b8b; /* DarkCyan */
+    border-color: #e0ffff; /* LightCyan */
+}
+
+body.gigi-mode .character-section-header {
+    color: #00ffff; /* Cyan */
+    border-color: #e0ffff; /* LightCyan */
+}
+
+.character-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.character-row input[type="checkbox"] {
+  margin-right: 8px;
+  appearance: none;
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #7b1fa2; /* Purple */
+  border-radius: 4px;
+  background-color: #f3e5f5; /* Very light purple */
+  cursor: pointer;
+  position: relative;
+  top: 2px;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+body.dark-mode .character-row input[type="checkbox"] {
+    background-color: #4a3c5c; /* Darker purple */
+    border-color: #7b1fa2; /* Purple */
+}
+
+body.midnight-mode .character-row input[type="checkbox"] {
+    background-color: #333333;
+    border-color: #ffd700;
+}
+
+body.boxten-mode .character-row input[type="checkbox"] {
+    background-color: #483d8b; /* Dark blue */
+    border-color: #00ffff; /* Cyan */
+}
+
+body.brightney-mode .character-row input[type="checkbox"] {
+    background-color: #a52a2a; /* Dark red */
+    border-color: #ffffff; /* White */
+}
+
+body.connie-mode .character-row input[type="checkbox"] {
+    background-color: #f0f8ff; /* AliceBlue */
+    border-color: #4682b4; /* SteelBlue */
+}
+
+body.cosmo-mode .character-row input[type="checkbox"] {
+    background-color: #805b3e; /* Lighter brown */
+    border-color: #ffc0cb; /* Pink */
+}
+
+body.finn-mode .character-row input[type="checkbox"] {
+    background-color: #5f9ea0; /* CadetBlue */
+    border-color: #ffa500; /* Orange */
+}
+
+body.flutter-mode .character-row input[type="checkbox"] {
+    background-color: #ffebf0; /* LavenderBlush */
+    border-color: #008b8b; /* DarkCyan */
+}
+
+body.gigi-mode .character-row input[type="checkbox"] {
+    background-color: #cd5c5c; /* IndianRed */
+    border-color: #00ffff; /* Cyan */
+}
+
+.character-row input[type="checkbox"]:checked {
+  background-color: #7b1fa2; /* Purple */
+}
+
+body.dark-mode .character-row input[type="checkbox"]:checked {
+    background-color: #d1c4e9; /* Very light grey-purple */
+}
+
+body.midnight-mode .character-row input[type="checkbox"]:checked {
+    background-color: #ffd700;
+}
+
+body.boxten-mode .character-row input[type="checkbox"]:checked {
+    background-color: #00ffff; /* Cyan */
+}
+
+body.brightney-mode .character-row input[type="checkbox"]:checked {
+    background-color: #ffffff; /* White */
+}
+
+body.connie-mode .character-row input[type="checkbox"]:checked {
+    background-color: #4682b4; /* SteelBlue */
+}
+
+body.cosmo-mode .character-row input[type="checkbox"]:checked {
+    background-color: #ffc0cb; /* Pink */
+}
+
+body.finn-mode .character-row input[type="checkbox"]:checked {
+    background-color: #ffa500; /* Orange */
+}
+
+body.flutter-mode .character-row input[type="checkbox"]:checked {
+    background-color: #00ffff; /* Cyan */
+}
+
+body.gigi-mode .character-row input[type="checkbox"]:checked {
+    background-color: #00ffff; /* Cyan */
+}
+
+.character-row input[type="checkbox"]:checked::after {
+  content: '\2713';
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white; /* Checkmark color */
+  font-size: 14px;
+}
+
+body.dark-mode .character-row input[type="checkbox"]:checked::after {
+    color: #3a2b4d; /* Dark purple */
+}
+
+body.midnight-mode .character-row input[type="checkbox"]:checked::after {
+    color: #000000;
+}
+
+body.boxten-mode .character-row input[type="checkbox"]:checked::after {
+    color: #4b0082; /* Indigo */
+}
+
+body.brightney-mode .character-row input[type="checkbox"]:checked::after {
+    color: #8b0000; /* Dark red */
+}
+
+body.connie-mode .character-row input[type="checkbox"]:checked::after {
+    color: #ffffff; /* White */
+}
+
+body.cosmo-mode .character-row input[type="checkbox"]:checked::after {
+    color: #8b4513; /* SaddleBrown */
+}
+
+body.finn-mode .character-row input[type="checkbox"]:checked::after {
+    color: #ffffff; /* White */
+}
+
+body.flutter-mode .character-row input[type="checkbox"]:checked::after {
+    color: #000000; /* Black */
+}
+
+body.gigi-mode .character-row input[type="checkbox"]:checked::after {
+    color: #b22222; /* FireBrick */
+}
+
+.character-row label {
+  margin-left: 0;
+  flex-grow: 1;
+  cursor: pointer;
+  font-weight: bold;
+  color: #4527a0; /* Darker purple */
+  transition: color 0.3s ease;
+}
+
+body.dark-mode .character-row label {
+    color: #b39ddb; /* Light purple */
+}
+
+body.midnight-mode .character-row label {
+    color: #eeeeee;
+}
+
+body.boxten-mode .character-row label {
+    color: #ffffff; /* White */
+}
+
+body.brightney-mode .character-row label {
+    color: #ffffff; /* White */
+}
+
+body.connie-mode .character-row label {
+    color: #000000; /* Black */
+}
+
+body.cosmo-mode .character-row label {
+    color: #ffffff; /* White */
+}
+
+body.finn-mode .character-row label {
+    color: #ffffff; /* White */
+}
+
+body.flutter-mode .character-row label {
+    color: #000000; /* Black */
+}
+
+body.gigi-mode .character-row label {
+    color: #ffffff; /* White */
+}
+
+.character-description {
+  font-style: italic;
+  color: #673ab7; /* Medium purple */
+  margin-left: 30px;
+  margin-top: 4px;
+  font-size: 0.9em;
+  width: calc(100% - 30px); /* Adjusted width to account for margin-left */
+  box-sizing: border-box; /* Ensure padding and border are included in the width */
+  /* Ensure description uses the main font */
+  font-family: 'Fredoka', sans-serif;
+  transition: color 0.3s ease;
+}
+
+body.dark-mode .character-description {
+    color: #9575cd; /* Lighter purple */
+}
+
+body.midnight-mode .character-description {
+    color: #cccccc;
+}
+
+body.boxten-mode .character-description {
+    color: #d8bfd8; /* Thistle */
+}
+
+body.brightney-mode .character-description {
+    color: #f08080; /* LightCoral */
+}
+
+body.connie-mode .character-description {
+    color: #5f9ea0; /* CadetBlue */
+}
+
+body.cosmo-mode .character-description {
+    color: #ffdddd; /* Light pink */
+}
+
+body.finn-mode .character-description {
+    color: #add8e6; /* LightBlue */
+}
+
+body.flutter-mode .character-description {
+    color: #555555; /* Dark gray */
+}
+
+body.gigi-mode .character-description {
+    color: #ffcccc; /* Light red */
+}
+
+#placeholder {
+  text-align: center;
+  font-style: italic;
+  color: #9575cd; /* Lighter purple */
+  margin-top: 15px;
+  transition: color 0.3s ease;
+}
+
+body.dark-mode #placeholder {
+    color: #b39ddb; /* Light purple */
+}
+
+body.midnight-mode #placeholder {
+    color: #cccccc;
+}
+
+body.boxten-mode #placeholder {
+    color: #d8bfd8; /* Thistle */
+}
+
+body.brightney-mode #placeholder {
+    color: #f08080; /* LightCoral */
+}
+
+body.connie-mode #placeholder {
+    color: #5f9ea0; /* CadetBlue */
+}
+
+body.cosmo-mode #placeholder {
+    color: #ffdddd; /* Light pink */
+}
+
+body.finn-mode #placeholder {
+    color: #add8e6; /* LightBlue */
+}
+
+body.flutter-mode #placeholder {
+    color: #555555; /* Dark gray */
+}
+
+body.gigi-mode #placeholder {
+    color: #ffcccc; /* Light red */
+}
+
+#output {
+  white-space: pre-wrap;
+  overflow-x: auto;
+  /* Change font to a default font for the script output */
+  font-family: sans-serif;
+  background-color: #fffde7; /* Very light yellow */
+  color: #3e2723; /* Dark brown */
+  border: 1px solid #fff59d; /* Lighter yellow */
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode #output {
+    background-color: #2b201e; /* Darker brown */
+    border-color: #4e342e; /* Medium brown */
+    color: #fffde7; /* Very light yellow */
+}
+
+body.midnight-mode #output {
+    background-color: #111111;
+    border-color: #444444;
+    color: #eeeeee;
+}
+
+body.boxten-mode #output {
+    background-color: #2f2547; /* Dark blue */
+    color: #ffffff; /* White */
+}
+
+body.brightney-mode #output {
+    background-color: #500000; /* Dark red */
+    color: #ffffff; /* White */
+}
+
+body.connie-mode #output {
+    background-color: #f0f8ff; /* AliceBlue */
+    color: #000000; /* Black */
+    border: 1px solid #b0e0e6; /* PowderBlue */
+}
+
+body.cosmo-mode #output {
+    background-color: #5c3c1d; /* Darker brown */
+    color: #ffffff; /* White */
+}
+
+body.finn-mode #output {
+    background-color: #5f9ea0; /* CadetBlue */
+    color: #ffffff;
+}
+
+body.flutter-mode #output {
+    background-color: #ffebf0; /* LavenderBlush */
+    color: #000000;
+    border: 1px solid #e0ffff; /* LightCyan */
+}
+
+body.gigi-mode #output {
+    background-color: #cd5c5c; /* IndianRed */
+    color: #ffffff;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 20px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: .4s;
+  transition: .4s;
+  border-radius: 20px;
+}
+
+body.dark-mode .slider {
+    background-color: #555; /* Darker grey */
+}
+
+body.midnight-mode .slider {
+    background-color: #555555;
+}
+
+body.boxten-mode .slider {
+    background-color: #555; /* Darker grey */
+}
+
+body.brightney-mode .slider {
+    background-color: #555; /* Darker grey */
+}
+
+body.connie-mode .slider {
+    background-color: #ccc; /* Darker grey */
+}
+
+body.cosmo-mode .slider {
+    background-color: #555; /* Darker grey */
+}
+
+body.finn-mode .slider {
+    background-color: #555; /* Darker grey */
+}
+
+body.flutter-mode .slider {
+    background-color: #ccc; /* Light grey */
+}
+
+body.gigi-mode .slider {
+    background-color: #555; /* Darker grey */
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  left: 2px;
+  bottom: 2px;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+  border-radius: 50%;
+}
+
+body.dark-mode .slider:before {
+    background-color: #ccc; /* Lighter grey */
+}
+
+body.midnight-mode .slider:before {
+    background-color: #cccccc;
+}
+
+body.boxten-mode .slider:before {
+    background-color: #cccccc;
+}
+
+body.brightney-mode .slider:before {
+    background-color: #cccccc;
+}
+
+body.connie-mode .slider:before {
+    background-color: white;
+}
+
+body.cosmo-mode .slider:before {
+    background-color: #cccccc;
+}
+
+body.finn-mode .slider:before {
+    background-color: #cccccc;
+}
+
+body.flutter-mode .slider:before {
+    background-color: white;
+}
+
+body.gigi-mode .slider:before {
+    background-color: #cccccc;
+}
+
+input:checked+.slider {
+  background-color: #ff80ab; /* Pink */
+}
+
+body.dark-mode input:checked+.slider {
+    background-color: #e91e63; /* Deeper pink */
+}
+
+body.midnight-mode input:checked+.slider {
+    background-color: #ffd700;
+}
+
+body.boxten-mode input:checked+.slider {
+    background-color: #00ffff; /* Cyan */
+}
+
+body.brightney-mode input:checked+.slider {
+    background-color: #ffffff; /* White */
+}
+
+body.connie-mode input:checked+.slider {
+    background-color: #87ceeb; /* SkyBlue */
+}
+
+body.cosmo-mode input:checked+.slider {
+    background-color: #ffc0cb; /* Pink */
+}
+
+body.finn-mode input:checked+.slider {
+    background-color: #ffa500; /* Orange */
+}
+
+body.flutter-mode input:checked+.slider {
+    background-color: #00ffff; /* Cyan */
+}
+
+body.gigi-mode input:checked+.slider {
+    background-color: #00ffff; /* Cyan */
+}
+
+input:focus+.slider {
+  box-shadow: 0 0 1px #ff80ab; /* Pink */
+}
+
+body.dark-mode input:focus+.slider {
+    box-shadow: 0 0 1px #e91e63; /* Deeper pink */
+}
+
+body.midnight-mode input:focus+.slider {
+    box-shadow: 0 0 1px #ffd700;
+}
+
+body.boxten-mode input:focus+.slider {
+    box-shadow: 0 0 1px #00ffff; /* Light cyan */
+}
+
+body.brightney-mode input:focus+.slider {
+    box-shadow: 0 0 1px #ffffff; /* Light white */
+}
+
+body.connie-mode input:focus+.slider {
+    box-shadow: 0 0 1px #87ceeb; /* SkyBlue */
+}
+
+body.cosmo-mode input:focus+.slider {
+    box-shadow: 0 0 1px #ffc0cb; /* Pink */
+}
+
+body.finn-mode input:focus+.slider {
+    box-shadow: 0 0 1px #ffa500; /* Orange */
+}
+
+body.flutter-mode input:focus+.slider {
+    box-shadow: 0 0 1px #00ffff; /* Cyan */
+}
+
+body.gigi-mode input:focus+.slider {
+    box-shadow: 0 0 1px #00ffff; /* Cyan */
+}
+
+input:checked+.slider:before {
+  -webkit-transform: translateX(20px);
+  -ms-transform: translateX(20px);
+  transform: translateX(20px);
+}
+
+#startLocationSelect {
+  padding: 8px;
+  border: 1px solid #b39ddb;
+  border-radius: 5px;
+  font-size: 16px;
+  background-color: #f3e5f5;
+  color: #3a2b4d;
+  font-family: 'Fredoka', sans-serif;
+  flex-grow: 1; /* Allow it to take available space */
+  max-width: calc(100% - 150px); /* Adjust based on label width */
+}
+
+body.dark-mode #startLocationSelect {
+  background-color: #4a3c5c;
+  border-color: #7b1fa2;
+  color: #d1c4e9;
+}
+
+body.midnight-mode #startLocationSelect {
+  background-color: #222222;
+  border-color: #ffd700;
+  color: #eeeeee;
+}
+
+body.boxten-mode #startLocationSelect {
+  background-color: #483d8b; /* Dark blue */
+  border-color: #00ffff; /* Cyan */
+  color: #ffffff;
+}
+
+body.brightney-mode #startLocationSelect {
+  background-color: #a52a2a; /* Dark red */
+  border-color: #ffffff; /* White */
+  color: #ffffff;
+}
+
+body.connie-mode #startLocationSelect {
+  background-color: #f0f8ff; /* AliceBlue */
+  border-color: #b0e0e6; /* PowderBlue */
+  color: #000000;
+}
+
+body.cosmo-mode #startLocationSelect {
+  background-color: #805b3e; /* Lighter brown */
+  border-color: #ffc0cb; /* Pink */
+  color: #ffffff;
+}
+
+body.finn-mode #startLocationSelect {
+  background-color: #5f9ea0; /* CadetBlue */
+  border-color: #ffa500; /* Orange */
+  color: #ffffff;
+}
+
+body.flutter-mode #startLocationSelect {
+  background-color: #ffebf0; /* LavenderBlush */
+  border-color: #008b8b; /* DarkCyan */
+  color: #000000;
+}
+
+body.gigi-mode #startLocationSelect {
+  background-color: #cd5c5c; /* IndianRed */
+  border-color: #00ffff; /* Cyan */
+  color: #ffffff;
+}
